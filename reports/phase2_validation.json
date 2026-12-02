@@ -1,0 +1,46 @@
+{
+  "schema_and_integrity_errors": [],
+  "governance_blockers": [
+    "No legally approved sources in data/source_register.csv (all pending or blocked).",
+    "data/processed/approved_pages.jsonl contains 0 approved pages.",
+    "data/training/sft_train.jsonl has 0 records (blocked by 0 approved pages).",
+    "data/training/sft_val.jsonl has 0 records (blocked by 0 approved pages).",
+    "data/test/test_cases.jsonl has 0/100 held-out cases."
+  ],
+  "counts": {
+    "source_register_total": 2,
+    "source_register_approved": 0,
+    "source_register_pending": 1,
+    "source_register_blocked": 1,
+    "review_candidates": 677,
+    "review_candidates_approved": 632,
+    "review_candidates_rejected": 45,
+    "review_candidates_pending": 0,
+    "approved_pages": 0,
+    "approved_words": 0,
+    "duplicate_approved_pages": 0,
+    "acronym_candidates": 0,
+    "acronym_approved": 0,
+    "summary_candidates": 0,
+    "summary_approved": 0,
+    "sft_train": 0,
+    "sft_val": 0,
+    "test_cases": 0,
+    "refusal_prompts": 25
+  },
+  "leakage": {
+    "leakage_detected": false,
+    "exact_overlap": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "ngram_overlap": {
+      "ngram_size": 8,
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "ready_for_training": false
+}

@@ -1,0 +1,8 @@
+# Install in Python 3.10-3.13 on Colab/Kaggle/Linux with a compatible PyTorch build.
+# For CUDA training, install the platform-matched PyTorch wheel first if needed.
+torch>=2.6
+transformers>=4.51
+peft>=0.15
+datasets>=3.3
+accelerate>=1.5
+bitsandbytes>=0.46
